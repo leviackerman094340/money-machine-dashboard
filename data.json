@@ -1,0 +1,34 @@
+{
+  "goal": { "target": 5000, "current": 0, "currency": "USD/month" },
+  "affiliates": [
+    { "name": "beehiiv", "commission": "50% recurring", "status": "need account", "link": "" },
+    { "name": "Cloudways", "commission": "$50-125/sale", "status": "apply with site", "link": "" },
+    { "name": "Semrush", "commission": "$200-350/sale", "status": "apply pending", "link": "" },
+    { "name": "HubSpot", "commission": "30% + $1000", "status": "apply pending", "link": "" }
+  ],
+  "revenue": [
+    { "date": "2025-01-30", "source": "Total", "amount": 0 }
+  ],
+  "content": [],
+  "subscribers": 0,
+  "opportunities": [
+    { "name": "Newsletter for solopreneurs", "potential": "$800-4000/mo", "priority": "high" },
+    { "name": "WP Hosting for agencies", "potential": "$1000-3000/mo", "priority": "high" },
+    { "name": "SEO tools for e-commerce", "potential": "$1200-4500/mo", "priority": "medium" }
+  ],
+  "projectStructure": {
+    "money-machine": {
+      "files": ["index.html", "cli.js", "AFFILIATES.md", "TRACKER.md", "package.json"],
+      "description": "Landing page + research automation"
+    },
+    "money-dashboard": {
+      "files": ["page.tsx", "layout.tsx", "globals.css", "package.json"],
+      "description": "This dashboard"
+    },
+    "MONEY_PLAN.md": {
+      "files": ["strategy document"],
+      "description": "Overall plan and notes"
+    }
+  },
+  "lastUpdated": "2025-01-30T22:06:00Z"
+}
